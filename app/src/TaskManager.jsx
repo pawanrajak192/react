@@ -7,7 +7,7 @@ function TaskManager() {
   const [task, setTask] = useState("");
   const [editIndex, setEditIndex] = useState(null);
 
-  // Add Task
+  // Add Task yaha task add kr skte hai 
   function addTask() {
     if (task.trim() === "") return;
 
@@ -15,19 +15,19 @@ function TaskManager() {
     setTask("");
   }
 
-  // Delete Task
+  // for deleting the task 
   function deleteTask(index) {
     const updatedTasks = tasks.filter((item, i) => i !== index);
     setTasks(updatedTasks);
   }
 
-  // Edit Task
+  // Edit  any Task
   function editTask(index) {
     setTask(tasks[index]);
     setEditIndex(index);
   }
 
-  // Update Task
+  // Update Task here 
   function updateTask() {
     if (task.trim() === "") return;
 
